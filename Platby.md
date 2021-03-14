@@ -1,5 +1,5 @@
 #### Platby
-Standardní platba
+##### Standardní platba
 Platba je určena pro úhradu objednávky platební kartou, bankovním převodem
 ---
 
