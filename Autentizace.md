@@ -6,13 +6,13 @@ Základním prvkem veškeré komunikace přes REST API je přístupový token, k
 
 Token je předáván jako autorizační parametr v hlavičce HTTP dotazu prostřednictvím Authorization: Bearer <Access-Token>. Token je nutné předávat pro každé další volání na API.
 
-### Lifecycle tokenu
+#### Lifecycle tokenu
 #### Best practice
 Použijte nižší čas expirace access tokenu.
 
 Čas expirace pro obnovovací tokeny je o něco delší dobu než access tokeny. Access token má platnost 30min, obnovovací token má platnost 60min.
 
-### Popis 
+####  Popis 
 REQUEST
 POST /api/oauth2/token
 
@@ -22,7 +22,7 @@ Request header
 Body
 --
 
-### RESPONSE
+#### RESPONSE
 
 
 ### Odkazy na další dokumentaci
