@@ -1,0 +1,1 @@
+Chybové kódy
