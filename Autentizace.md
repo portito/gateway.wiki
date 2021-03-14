@@ -22,10 +22,10 @@ Request header
 Body
 --
 
-#### RESPONSE
+RESPONSE
+--
 
-
-### Odkazy na další dokumentaci
+#### Odkazy na další dokumentaci
 [IETF](https://tools.ietf.org/html/draft-ietf-oauth-v2-31)
 [OAuth](https://oauth.net/2/)
 
